@@ -1,0 +1,1 @@
+> Consists of code snippets that can be used as a readymade reference
